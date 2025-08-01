@@ -28,5 +28,5 @@ To be able to execute or simulate the best swap, you need to pass your private k
 cargo run --release --example quickstart -- --swapper-pk $PK
 ```
 
-See [here](https://docs.propellerheads.xyz/tycho/for-solvers/tycho-quickstart) a complete guide on how to run the
+See [here](https://docs.propellerheads.xyz/tycho) a complete guide on how to run the
 Quickstart example.
